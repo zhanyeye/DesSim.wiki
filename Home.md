@@ -1,3 +1,3 @@
-Welcome to the DesSim wiki!
+Welcome to the DesSim wiki!  
 使用到的设计模式总结：
-1. 迭代器模式
+1. [迭代器模式](https://github.com/zhanyeye/DesSim/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E6%A8%A1%E5%BC%8F)
